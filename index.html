@@ -160,6 +160,7 @@ h1 { font-weight: 900; font-size: clamp(27px, 7.4vw, 92px); line-height: 1.02; l
 @media (max-width: 819px) { .stack { order: -1; } .stick { font-size: 14px; padding: 15px 20px; min-height: 48px; box-sizing: border-box; box-shadow: var(--shadow); } }
 .motion .sub, .motion .cap { color: var(--ink); }
 .mosaic { display: grid; gap: 22px; }
+@media (min-width: 760px) { .mosaic.m4 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 760px) { .mosaic { grid-template-columns: repeat(2, minmax(0, 1fr)); } .mosaic .clip:first-child { grid-column: 1 / -1; } }
 
 .five { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
@@ -339,8 +340,8 @@ ym(114133771, "init", { clickmap: true, trackLinks: true, accurateTrackBounce: t
 
 <section class="band motion" aria-labelledby="t3">
   <div class="in">
-    <div class="head"><h2 id="t3">Моушн-дизайн</h2><p class="sub">Анимация в After Effects: инфографика, сцены, интро и оживление логотипов.</p></div>
-    <div class="mosaic h" data-clips="olimp,intro,winter"></div>
+    <div class="head"><h2 id="t3">Моушн-дизайн</h2><p class="sub">Анимация в After Effects: заставки для YouTube-каналов, инфографика, сцены, интро и оживление логотипов.</p></div>
+    <div class="mosaic h m4" data-clips="mebal,olimp,intro,winter"></div>
     <div class="subhead"><h3>Анимация логотипов</h3><p class="sub">Превращаю статичный знак в короткую заставку для канала, рекламы или презентации.</p></div>
     <div class="five h" data-clips="blind,logo1,logo3"></div>
   </div>
@@ -435,7 +436,7 @@ var CLIPS = {
   cl5: ['Интервью с врачом', '00:57'], cl6: ['Интервью с гигиенистом', '00:50'], cl7: ['Диагностика', '00:58'], cl8: ['Ортопедия', '00:59'],
   cl9: ['Ортодонтия', '01:31'], cl10: ['Акция на чистку Airflow', '00:31'], cl11: ['Акция на имплантацию', '00:30'], cl12: ['Премии 2ГИС и Яндекс Карт', '00:58'],
   cl13: ['Подарочные сертификаты', '00:26'], cl15: ['Интервью с субтитрами', '00:54'], cl18: ['Розыгрыш к 8 марта', '00:28'], cl19: ['Детская стоматология', '00:54'],
-  olimp: ['Промо олимпиады по информатике', '00:28'], intro: ['Интро, набор анимаций', '00:24'], winter: ['Зимняя деревня, параллакс', '00:10'],
+  mebal: ['Заставка YouTube-канала Mebaliance', '00:05'], olimp: ['Промо олимпиады по информатике', '00:28'], intro: ['Интро, набор анимаций', '00:24'], winter: ['Зимняя деревня, параллакс', '00:10'],
   blind: ['BlindWine', '00:10'], logo1: ['travcoding', '00:08'], logo3: ['GRANT', '00:04']
 };
 document.querySelectorAll('[data-clips]').forEach(function (box) {
